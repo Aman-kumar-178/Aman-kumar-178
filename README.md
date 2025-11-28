@@ -112,21 +112,6 @@ Full Stack Developer • AI/ML Engineer • Cloud & DevOps Specialist
 - Selenium, Automation Scripts  
 - System Design, SDLC, OOP  
 - JUnit Testing  
-
----
-
-# ⚙️ Workflow Animation
-<p align="center">
-  <img src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/dev-working.gif" width="600">
-</p>
-
----
-
-# 🚀 3D Tech Stack Animation
-<p align="center">
-  <img src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/tech-animation.gif" width="600"/>
-</p>
-
 ---
 
 # 📊 GitHub Stats
@@ -139,13 +124,6 @@ Full Stack Developer • AI/ML Engineer • Cloud & DevOps Specialist
 # 🐍 Contribution Snake
 <p align="center">
   <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" width="80%"/>
-</p>
-
----
-
-# 📈 Visitors Badge
-<p align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=Aman-kumar-178.Aman-kumar-178" />
 </p>
 
 ---
